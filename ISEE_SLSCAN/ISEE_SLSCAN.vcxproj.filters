@@ -1,0 +1,191 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{D9D6E242-F8AF-46E4-B9FD-80ECBC20BA3E}</UniqueIdentifier>
+      <Extensions>qrc;*</Extensions>
+      <ParseFiles>false</ParseFiles>
+    </Filter>
+    <Filter Include="Form Files">
+      <UniqueIdentifier>{99349809-55BA-4b9d-BF79-8FDBB0286EB3}</UniqueIdentifier>
+      <Extensions>ui</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{D9D6E242-F8AF-46E4-B9FD-80ECBC20BA3E}</UniqueIdentifier>
+      <Extensions>qrc;*</Extensions>
+      <ParseFiles>false</ParseFiles>
+    </Filter>
+    <Filter Include="Generated Files">
+      <UniqueIdentifier>{71ED8ED8-ACB9-4CE9-BBE1-E00B30144E11}</UniqueIdentifier>
+      <Extensions>moc;h;cpp</Extensions>
+      <SourceControlFiles>False</SourceControlFiles>
+    </Filter>
+    <Filter Include="Header Files\X22">
+      <UniqueIdentifier>{ae4fc7d0-bfbb-4f9e-b65a-b44229b62ab0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Mitsubishi">
+      <UniqueIdentifier>{8f9a9772-11b0-4c9f-80da-9084eddcccf7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Plot">
+      <UniqueIdentifier>{c8b340ad-114f-4357-a12f-5594f09cbcec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\X22">
+      <UniqueIdentifier>{fe956775-b96f-4a44-b1b2-c16ec8ae7bae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Mitsubishi">
+      <UniqueIdentifier>{abb9744c-b92a-4199-aa57-7574408d1c5d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Plot">
+      <UniqueIdentifier>{c1a02756-ee28-4da2-a721-12821549c1e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ATS">
+      <UniqueIdentifier>{bd87f4fc-3858-4887-a592-bc6690fa0d92}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ISEE_SLSCAN.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="COMMAND_Class.cpp">
+      <Filter>Source Files\X22</Filter>
+    </ClCompile>
+    <ClCompile Include="DATA_Class.cpp">
+      <Filter>Source Files\X22</Filter>
+    </ClCompile>
+    <ClCompile Include="mtld.cpp">
+      <Filter>Source Files\X22</Filter>
+    </ClCompile>
+    <ClCompile Include="UltraSonicClass.cpp">
+      <Filter>Source Files\X22</Filter>
+    </ClCompile>
+    <ClCompile Include="BottomLayer4Mitsubishi.cpp">
+      <Filter>Source Files\Mitsubishi</Filter>
+    </ClCompile>
+    <ClCompile Include="MidLayer4Mitsubishi.cpp">
+      <Filter>Source Files\Mitsubishi</Filter>
+    </ClCompile>
+    <ClCompile Include="qcustomplot.cpp">
+      <Filter>Source Files\Plot</Filter>
+    </ClCompile>
+    <ClCompile Include="QCustomMydraw.cpp">
+      <Filter>Source Files\Plot</Filter>
+    </ClCompile>
+    <ClCompile Include="QCustomMySlider.cpp">
+      <Filter>Source Files\Plot</Filter>
+    </ClCompile>
+    <ClCompile Include="SuperSignal.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ATS9350_MIDLAYER.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FileClass.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="ISEE_SLSCAN.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="UltraSonicClass.h">
+      <Filter>Header Files\X22</Filter>
+    </QtMoc>
+    <QtMoc Include="DATA_CLASS.h">
+      <Filter>Header Files\X22</Filter>
+    </QtMoc>
+    <QtMoc Include="COMMAND_Class.h">
+      <Filter>Header Files\X22</Filter>
+    </QtMoc>
+    <QtMoc Include="BottomLayer4Mitsubishi.h">
+      <Filter>Header Files\Mitsubishi</Filter>
+    </QtMoc>
+    <QtMoc Include="MidLayer4Mitsubishi.h">
+      <Filter>Header Files\Mitsubishi</Filter>
+    </QtMoc>
+    <QtMoc Include="qcustomplot.h">
+      <Filter>Header Files\Plot</Filter>
+    </QtMoc>
+    <QtMoc Include="QCustomMySlider.h">
+      <Filter>Header Files\Plot</Filter>
+    </QtMoc>
+    <QtMoc Include="QCustomMydraw.h">
+      <Filter>Header Files\Plot</Filter>
+    </QtMoc>
+    <QtMoc Include="SuperSignal.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="ATS9350_MIDLAYER.h">
+      <Filter>Header Files\ATS</Filter>
+    </QtMoc>
+    <QtMoc Include="FileClass.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+  </ItemGroup>
+  <ItemGroup>
+    <QtUic Include="ISEE_SLSCAN.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="ISEE_SLSCAN.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="mtld.h">
+      <Filter>Header Files\X22</Filter>
+    </ClInclude>
+    <ClInclude Include="X22struct.h">
+      <Filter>Header Files\X22</Filter>
+    </ClInclude>
+    <ClInclude Include="ISEEstruct.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ATSstruct.h">
+      <Filter>Header Files\ATS</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\AlazarRC.h">
+      <Filter>Header Files\ATS</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\AlazarApi.h">
+      <Filter>Header Files\ATS</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\AlazarCmd.h">
+      <Filter>Header Files\ATS</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\AlazarDSP.h">
+      <Filter>Header Files\ATS</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\AlazarError.h">
+      <Filter>Header Files\ATS</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource1.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="Library\x64\ATSApi.lib">
+      <Filter>Header Files\ATS</Filter>
+    </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ISEE_SLSCAN1.rc" />
+    <ResourceCompile Include="ISEE_SLSCAN.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

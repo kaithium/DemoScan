@@ -1,0 +1,1 @@
+ISEE_SLSCAN_NewVersion_40_02_By_Zhe   修复了采集卡数据位数不能为10000整的bug

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/ISEE_SLSCAN">
+    <file>Scan.ico</file>
+    <file>HUSTWUXI.png</file>
+  </qresource>
+</RCC>
